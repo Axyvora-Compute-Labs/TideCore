@@ -1,0 +1,24 @@
+wire_id,from_ref,from_pin,to_ref,to_pin,net,conductor_mm2,colour,max_current_A,protection,length_m,notes
+W1,PV1,+,U1,PV+,PV+,6,red,11,CB1 16 A,8.0,"PV1 and PV2 in series; through J1, SPD1 tap and CB1"
+W2,PV2,−,U1,PV−,PV−,6,black,11,CB1 16 A,8.0,Through J1 and CB1
+W3,U1,BAT+,BT1,+,BAT+,35,red,80,F1 80 A,1.0,Through S1 and F1
+W4,U1,BAT−,R1,load side,0V,35,black,80,,1.0,
+W5,U1,LOAD+,J2,1,+24V_POD,6,red,15,F2 15 A,1.0,Through F2 and CB2
+W6,U1,LOAD−,J2,2,0V_POD,6,black,15,,1.0,
+W7,BT1,−,R1,battery side,BAT−,35,black,80,,0.3,Only BT1− lands on the battery side
+W8,R1,sense +,U2,IN+,sense,0.25,twisted pair,0.01,,0.3,Kelvin pair with W9
+W9,R1,sense −,U2,IN−,sense,0.25,twisted pair,0.01,,0.3,Kelvin pair with W8
+W10,+24V_BUS,,U3,IN+,+24V_BUS,1.5,red,5,F3 5 A,0.5,
+W11,+24V_BUS,,U4,IN+,+24V_BUS,1.0,red,2,F4 2 A,0.5,
+W12,U3,OUT+/OUT−,"U7, SW1",12V,+12V_AUX,1.5,red/black,5,U3 current limit,1.0,Router and switch
+W13,U1,VE.Direct,U6,USB,VE_DIRECT,VE.Direct-USB,,,,1.0,
+W14,U2,SDA/SCL/VS/GND,U6,I²C header,I2C,4-way,,0.1,,0.3,
+W15,U6,RJ45,SW1,P2,ETH,Cat6,,,,0.5,
+W16,J2,3–6,SW1,P3,ETH_POD,Cat6,,,,0.5,
+W17,U7,LAN,SW1,P1,ETH,Cat6,,,,0.5,
+W18,ANT1,N,U7,ANT,RF,coax,,,arrestor,3.0,"Low-loss coax, bonded arrestor"
+W19,ANT2,N,U8,ANT,RF,coax,,,arrestor,3.0,Active GNSS antenna
+W20,J2,tether,POD,tether,TETHER,2 × 4 + Cat6,,15,F2 15 A,15,Hybrid tether
+W21,U3,OUT+,NL1,+12V,+12V_AUX,1.0,red/black,2,F6 2 A,3.0,Up the mast
+W22,BOND,,LK1,,BOND,6,green/yellow,,,,"Anodes, mast and frame"
+W23,U4,OUT+/OUT−,U6,5V,+5V_GW,1.0,red/black,2,U4 current limit,0.5,

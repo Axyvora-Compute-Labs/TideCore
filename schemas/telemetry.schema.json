@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:axyvora:tidecore:telemetry:1",
+  "title": "TideCore node telemetry",
+  "description": "Body of GET /telemetry from the TideCore node agent (software/tidecore/node.py). Consumers must ignore unknown fields. SPDX-License-Identifier: Apache-2.0",
+  "type": "object",
+  "required": ["node", "t", "volts", "amps", "watts", "soc", "mode", "wh_consumed", "actions"],
+  "properties": {
+    "node": {"type": "string", "minLength": 1, "description": "Host name of the node"},
+    "t": {"type": "number", "description": "Sample time, Unix seconds"},
+    "volts": {"type": "number", "minimum": 0, "maximum": 100, "description": "Bus voltage at the power monitor, V"},
+    "amps": {"type": "number", "description": "Current through the shunt, A. Positive means the load draws from the battery"},
+    "watts": {"type": "number", "description": "Load power, W"},
+    "soc": {"type": "number", "minimum": 0, "maximum": 100, "description": "Estimated battery state of charge, %"},
+    "mode": {"type": "string", "enum": ["FULL", "ECO", "SURVIVAL", "SHUTDOWN"], "description": "Power scheduler mode"},
+    "wh_consumed": {"type": "number", "minimum": 0, "description": "Energy used since the agent started, Wh"},
+    "actions": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Commands issued at this sample because the mode changed. Without --live they are logged but not run"
+    }
+  },
+  "additionalProperties": true
+}

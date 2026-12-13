@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use TideCore, please cite it as below."
+title: "Axyvora TideCore: open hardware and software for a solar-powered ocean compute module"
+type: software
+authors:
+  - name: "Axyvora Compute Labs"
+    website: "https://www.axyvoracomputelabs.com/"
+version: 0.1.0
+date-released: 2026-12-13
+license:
+  - Apache-2.0
+  - CERN-OHL-P-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/Axyvora-Compute-Labs/TideCore"
+url: "https://www.axyvoracomputelabs.com/"
+keywords:
+  - solar energy
+  - edge computing
+  - ocean
+  - open hardware
+  - energy model
+abstract: >-
+  Schematics, bills of materials, wiring tables, software and test procedures for TideCore,
+  a solar-powered compute module cooled by seawater, developed in four phases from a 20 W
+  bench kit to a 3 kW floating compute raft.

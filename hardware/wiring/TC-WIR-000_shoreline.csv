@@ -1,0 +1,13 @@
+wire_id,from_ref,from_pin,to_ref,to_pin,net,conductor_mm2,colour,max_current_A,protection,length_m,notes
+W1,PV1,+,U1,PV+,PV+,1.5,red,1.2,source limited,2.0,Through J1
+W2,PV1,−,U1,PV−,PV−,1.5,black,1.2,source limited,2.0,Through J1
+W3,U1,BAT+,BT1,+,BAT+,1.5,red,5,F1 5 A,0.5,F1 within 150 mm of BT1+
+W4,U1,BAT−,BT1,−,BAT−,1.5,black,5,,0.5,
+W5,U1,LOAD+,U2,VIN+,+12V_LOAD,1.0,red,3,U1 load output,0.3,
+W6,U1,LOAD−,U3,IN−,0V,1.0,black,3,,0.3,The only 0V reference (TC-SCH-001 note 3)
+W7,U3,OUT+/OUT−,U4,USB-C,+5V,USB-C,,3,U3 current limit,1.0,Lead rated for 3 A
+W8,U3,OUT+/OUT−,SW1,DC+/DC−,+5V,0.5,red/black,1,U3 current limit,0.5,Barrel or USB lead to suit SW1
+W9,PC1,ETH,SW1,P2,ETH,Cat6,,,,2.0,Patch cable
+W10,U4,RJ45,SW1,P1,ETH,Cat6,,,,0.5,Patch cable
+W11,U2,VCC/GND/SCL/SDA,U4,J8-1/6/5/3,"3V3, 0V, I2C",jumper,,0.1,,0.3,Keep under 30 cm
+W12,U2,VIN−,U3,IN+,+12V_MEAS,1.0,red,3,U1 load output,0.3,

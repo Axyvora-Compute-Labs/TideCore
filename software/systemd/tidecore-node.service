@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: Apache-2.0
+[Unit]
+Description=Axyvora TideCore node agent (telemetry + power scheduler)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/TideCore/software
+ExecStart=/usr/bin/python3 -m tidecore.node --live --csv /home/pi/TideCore/software/logs/power.csv
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

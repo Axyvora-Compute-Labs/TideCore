@@ -1,0 +1,22 @@
+Axyvora TideCore
+Copyright 2026 Axyvora Compute Labs
+
+This repository is licensed under three licences, one for each kind of material.
+
+  Material                                   Licence            Full text
+  -----------------------------------------  -----------------  --------------------------------
+  Software: software/, tools/, schemas/,     Apache-2.0         LICENSES/Apache-2.0.txt
+  .github/
+  Hardware: hardware/ (schematics and their  CERN-OHL-P-2.0     LICENSES/CERN-OHL-P-2.0.txt
+  Python sources, BOMs, wiring tables)
+  Documentation: docs/ and the README files  CC-BY-4.0          LICENSES/CC-BY-4.0.txt
+
+Source files carry an SPDX-License-Identifier line where the format allows one. Where a file
+says otherwise, the file wins.
+
+Not covered by these licences: the names "Axyvora", "Axyvora Compute Labs" and "TideCore" and
+the related logos, which are trademarks of Axyvora Compute Labs. The proprietary modules
+described in docs/architecture.md (tidecore_fleet, tidecore_thermal, pod and mooring designs,
+cloud services) are not part of this repository and are not licensed by it.
+
+All material is provided "as is", without warranty of any kind. See the licence texts.

@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: Apache-2.0
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidecore"
+version = "0.1.0"
+description = "Open-core node agent, power scheduler and energy model for Axyvora TideCore, the solar-powered ocean compute module"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "Axyvora Compute Labs"}]
+keywords = ["solar", "edge computing", "marine", "energy model", "INA219", "Jetson", "Raspberry Pi"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: System :: Hardware",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+hw = ["smbus2>=0.4"]
+plot = ["matplotlib>=3.5"]
+dev = ["pytest>=7", "jsonschema>=4"]
+
+[project.scripts]
+tidecore-node = "tidecore.node:main"
+
+[project.urls]
+Homepage = "https://www.axyvoracomputelabs.com/"
+
+[tool.setuptools]
+packages = ["tidecore"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

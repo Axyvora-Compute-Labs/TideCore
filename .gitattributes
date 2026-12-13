@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.svg text -diff linguist-generated=true
+hardware/schematics/** linguist-generated=true
